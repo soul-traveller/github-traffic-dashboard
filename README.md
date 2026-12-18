@@ -5,7 +5,7 @@ https://soul-traveller.github.io/github-traffic-dashboard/
 
 This dashboard tracks historical traffic data (clones and views) for GitHub repositories.
 
-**Last Updated:** 2026-12-17T07:54:23.744266Z
+**Last Updated:** 2026-12-18T07:30:10.420872Z
 
 ## 📋 How Metrics Are Calculated
 
@@ -94,9 +94,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 11 | 10 |
-| Last 90 Days | 33 | 31 |
-| Lifetime | 286 | 170 |
+| Last 30 Days | 12 | 11 |
+| Last 90 Days | 34 | 32 |
+| Lifetime | 287 | 171 |
 
 ### 📄 Repeat vs New Clones
 
@@ -106,9 +106,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 11 | 10 | 1 | 9.1% |
-| Last 90 Days | 33 | 31 | 2 | 6.1% |
-| Lifetime | 286 | 170 | 116 | 40.6% |
+| Last 30 Days | 12 | 11 | 1 | 8.3% |
+| Last 90 Days | 34 | 32 | 2 | 5.9% |
+| Lifetime | 287 | 171 | 116 | 40.4% |
 
 ### 👀 Views
 
@@ -116,9 +116,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 19 | 18 |
-| Last 90 Days | 105 | 43 |
-| Lifetime | 347 | 133 |
+| Last 30 Days | 18 | 17 |
+| Last 90 Days | 107 | 45 |
+| Lifetime | 349 | 135 |
 
 ### 📞 Referrers
 
@@ -139,9 +139,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
-| Last 30 Days | 19 | 18 | 1 | 5.3% |
-| Last 90 Days | 105 | 43 | 62 | 59.0% |
-| Lifetime | 347 | 133 | 214 | 61.7% |
+| Last 30 Days | 18 | 17 | 1 | 5.6% |
+| Last 90 Days | 107 | 45 | 62 | 57.9% |
+| Lifetime | 349 | 135 | 214 | 61.3% |
 
 ### 📈 Traffic Graphs
 
@@ -386,7 +386,7 @@ Quick navigation to repository statistics:
 | Period | Total | Unique |
 |--------|-------|--------|
 | Last 30 Days | 20 | 20 |
-| Last 90 Days | 50 | 48 |
+| Last 90 Days | 49 | 47 |
 | Lifetime | 171 | 155 |
 
 ### 📄 Repeat vs New Clones
@@ -398,7 +398,7 @@ Quick navigation to repository statistics:
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
 | Last 30 Days | 20 | 20 | 0 | 0.0% |
-| Last 90 Days | 50 | 48 | 2 | 4.0% |
+| Last 90 Days | 49 | 47 | 2 | 4.1% |
 | Lifetime | 171 | 155 | 16 | 9.4% |
 
 ### 👀 Views
@@ -483,9 +483,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 1464 | 191 |
-| Last 90 Days | 1978 | 494 |
-| Lifetime | 4734 | 1898 |
+| Last 30 Days | 1467 | 193 |
+| Last 90 Days | 1962 | 482 |
+| Lifetime | 4740 | 1902 |
 
 ### 📄 Repeat vs New Clones
 
@@ -495,9 +495,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 1464 | 191 | 1273 | 87.0% |
-| Last 90 Days | 1978 | 494 | 1484 | 75.0% |
-| Lifetime | 4734 | 1898 | 2836 | 59.9% |
+| Last 30 Days | 1467 | 193 | 1274 | 86.8% |
+| Last 90 Days | 1962 | 482 | 1480 | 75.4% |
+| Lifetime | 4740 | 1902 | 2838 | 59.9% |
 
 ### 👀 Views
 
