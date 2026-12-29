@@ -5,7 +5,7 @@ https://soul-traveller.github.io/github-traffic-dashboard/
 
 This dashboard tracks historical traffic data (clones and views) for GitHub repositories.
 
-**Last Updated:** 2026-12-28T09:00:02.057011Z
+**Last Updated:** 2026-12-29T08:56:12.588833Z
 
 ## 📋 How Metrics Are Calculated
 
@@ -117,20 +117,19 @@ Quick navigation to repository statistics:
 | Period | Total | Unique |
 |--------|-------|--------|
 | Last 30 Days | 29 | 20 |
-| Last 90 Days | 74 | 43 |
+| Last 90 Days | 71 | 42 |
 | Lifetime | 364 | 142 |
 
 ### 📞 Referrers
 
 *Top referrer sources driving traffic to this repository.*
 
-**Total Unique Referrers:** 5
+**Total Unique Referrers:** 4
 
 | Referrer | Total Views | Unique Visitors |
 |----------|-------------|----------------|
 | Bing | 2 | 1 |
 | soul-traveller.github.io | 2 | 1 |
-| Google | 1 | 1 |
 | druckerchannel.de | 1 | 1 |
 | github.com | 1 | 1 |
 
@@ -143,7 +142,7 @@ Quick navigation to repository statistics:
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
 | Last 30 Days | 29 | 20 | 9 | 31.0% |
-| Last 90 Days | 74 | 43 | 31 | 41.9% |
+| Last 90 Days | 71 | 42 | 29 | 40.8% |
 | Lifetime | 364 | 142 | 222 | 61.0% |
 
 ### 📈 Traffic Graphs
@@ -389,7 +388,7 @@ Quick navigation to repository statistics:
 | Period | Total | Unique |
 |--------|-------|--------|
 | Last 30 Days | 95 | 35 |
-| Last 90 Days | 129 | 67 |
+| Last 90 Days | 128 | 66 |
 | Lifetime | 254 | 178 |
 
 ### 📄 Repeat vs New Clones
@@ -401,7 +400,7 @@ Quick navigation to repository statistics:
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
 | Last 30 Days | 95 | 35 | 60 | 63.2% |
-| Last 90 Days | 129 | 67 | 62 | 48.1% |
+| Last 90 Days | 128 | 66 | 62 | 48.4% |
 | Lifetime | 254 | 178 | 76 | 29.9% |
 
 ### 👀 Views
@@ -418,11 +417,9 @@ Quick navigation to repository statistics:
 
 *Top referrer sources driving traffic to this repository.*
 
-**Total Unique Referrers:** 1
+**Total Unique Referrers:** 0
 
-| Referrer | Total Views | Unique Visitors |
-|----------|-------------|----------------|
-| soul-traveller.github.io | 2 | 1 |
+*No referrer data available.*
 
 ### 👥 Repeat vs New Visitors
 
@@ -486,9 +483,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 1490 | 206 |
-| Last 90 Days | 2034 | 519 |
-| Lifetime | 4881 | 1985 |
+| Last 30 Days | 1498 | 211 |
+| Last 90 Days | 2052 | 529 |
+| Lifetime | 4902 | 1997 |
 
 ### 📄 Repeat vs New Clones
 
@@ -498,9 +495,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 1490 | 206 | 1284 | 86.2% |
-| Last 90 Days | 2034 | 519 | 1515 | 74.5% |
-| Lifetime | 4881 | 1985 | 2896 | 59.3% |
+| Last 30 Days | 1498 | 211 | 1287 | 85.9% |
+| Last 90 Days | 2052 | 529 | 1523 | 74.2% |
+| Lifetime | 4902 | 1997 | 2905 | 59.3% |
 
 ### 👀 Views
 
